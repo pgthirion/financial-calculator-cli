@@ -18,13 +18,15 @@ A robust Python command-line utility designed to help users perform essential fi
 
 ## Installation
 
-1.  **Clone the repository:**
+1.  **Download the Script:**
+    * Click the green **<> Code** button at the top of this page.
+    * Select **Download ZIP**.
+    * Extract the ZIP file to a folder on your computer.
 
-        git clone https://github.com/yourusername/financial-calculator-cli.git
+2.  **Open Terminal:**
+    * Open your command prompt or terminal and navigate to the extracted folder.
 
-2.  **Navigate to the directory:**
-
-        cd financial-calculator-cli
+        cd path/to/extracted-folder
 
 ## How to Use
 
